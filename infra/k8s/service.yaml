@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: beautiful-hamilton-30a547951a-srv
+  namespace: apps-prod
+spec:
+  selector:
+    app: beautiful-hamilton-30a547951a
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
